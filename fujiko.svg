@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" role="img" aria-labelledby="title desc">
+  <title id="title">深夜のインターネット</title>
+  <desc id="desc">ネットの言葉が右から左へ流れる。ときどき弾幕が消えてお茶だけの画面に切り替わり、そのあと弾幕に戻る。</desc>
+  <defs>
+    <clipPath id="frame"><rect x="1" y="1" width="958" height="358" rx="15"/></clipPath>
+    <linearGradient id="edge"><stop stop-color="#101720"/><stop offset=".09" stop-color="#101720" stop-opacity="0"/><stop offset=".91" stop-color="#101720" stop-opacity="0"/><stop offset="1" stop-color="#101720"/></linearGradient>
+    <style>
+      text { font-family:'SFMono-Regular',Consolas,'Hiragino Kaku Gothic ProN','Yu Gothic',monospace; }
+      .lane { animation:flow linear infinite; }
+      .stream { animation:stream 24s ease-in-out infinite; }
+      .tea { opacity:0; animation:tea 24s ease-in-out infinite; }
+      @keyframes flow { from { transform:translateX(0); } to { transform:translateX(-2400px); } }
+      @keyframes stream { 0%,68%,97%,100%{opacity:1} 71%,94%{opacity:0} }
+      @keyframes tea { 0%,71%,94%,100%{opacity:0;transform:translateY(6px)} 73%,91%{opacity:1;transform:translateY(0)} }
+      @media (prefers-reduced-motion:reduce) { .lane,.stream {animation:none} .tea {animation:none;opacity:0} }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="960" height="360" fill="#101720"/>
+    <circle cx="25" cy="25" r="3" fill="#b2ef88"/>
+    <text x="39" y="30" fill="#9caabd" font-size="12" letter-spacing="2">深夜のインターネット</text>
+    <text x="934" y="30" fill="#9caabd" font-size="12" text-anchor="end">常時接続</text>
+    <path d="M24 46H936" stroke="#283240"/>
+    <g class="stream" font-weight="700">
+      <g class="lane" style="animation-duration:34s;animation-delay:-6s">
+        <text x="0" y="98" font-size="29" fill="#eef0f4">今北産業</text>
+        <text x="300" y="98" font-size="26" fill="#a4b4c9">ぬるぽ</text>
+        <text x="490" y="98" font-size="32" fill="#ffd09e">ｶﾞｯ</text>
+        <text x="760" y="98" font-size="26" fill="#eef0f4">詳細キボンヌ</text>
+        <text x="1130" y="98" font-size="28" fill="#a4b4c9">半年ROMれ</text>
+        <text x="1490" y="98" font-size="29" fill="#eef0f4">おまいら落ち着け</text>
+        <text x="1970" y="98" font-size="32" fill="#b2ef88">ktkr</text>
+        <text x="2400" y="98" font-size="29" fill="#eef0f4">今北産業</text>
+        <text x="2700" y="98" font-size="26" fill="#a4b4c9">ぬるぽ</text>
+        <text x="2890" y="98" font-size="32" fill="#ffd09e">ｶﾞｯ</text>
+        <text x="3160" y="98" font-size="26" fill="#eef0f4">詳細キボンヌ</text>
+        <text x="3530" y="98" font-size="28" fill="#a4b4c9">半年ROMれ</text>
+        <text x="3890" y="98" font-size="29" fill="#eef0f4">おまいら落ち着け</text>
+        <text x="4370" y="98" font-size="32" fill="#b2ef88">ktkr</text>
+      </g>
+      <g class="lane" style="animation-duration:42s;animation-delay:-20s">
+        <text x="0" y="149" font-size="27" fill="#a4b4c9">( ﾟ∀ﾟ)o彡ﾟ</text>
+        <text x="380" y="149" font-size="27" fill="#eef0f4">それな</text>
+        <text x="650" y="149" font-size="31" fill="#b2ef88">もちつけ</text>
+        <text x="990" y="149" font-size="27" fill="#eef0f4">ﾜﾛﾀ</text>
+        <text x="1250" y="149" font-size="28" fill="#a4b4c9">インターネットやめられない</text>
+        <text x="1900" y="149" font-size="31" fill="#eef0f4">キタ━━(ﾟ∀ﾟ)━━!!</text>
+        <text x="2400" y="149" font-size="27" fill="#a4b4c9">( ﾟ∀ﾟ)o彡ﾟ</text>
+        <text x="2780" y="149" font-size="27" fill="#eef0f4">それな</text>
+        <text x="3050" y="149" font-size="31" fill="#b2ef88">もちつけ</text>
+        <text x="3390" y="149" font-size="27" fill="#eef0f4">ﾜﾛﾀ</text>
+        <text x="3650" y="149" font-size="28" fill="#a4b4c9">インターネットやめられない</text>
+        <text x="4300" y="149" font-size="31" fill="#eef0f4">キタ━━(ﾟ∀ﾟ)━━!!</text>
+      </g>
+      <g class="lane" style="animation-duration:30s;animation-delay:-2s">
+        <text x="0" y="211" font-size="43" fill="#e9f0e5">くぁwせdrfgtyふじこ</text>
+        <text x="760" y="211" font-size="38" fill="#b2ef88">wwwwwwwwww</text>
+        <text x="1220" y="211" font-size="35" fill="#ffd09e">日本語でおk</text>
+        <text x="1690" y="211" font-size="39" fill="#eef0f4">(；ﾟДﾟ)</text>
+        <text x="2060" y="211" font-size="28" fill="#a4b4c9">逝ってよし</text>
+        <text x="2400" y="211" font-size="43" fill="#e9f0e5">くぁwせdrfgtyふじこ</text>
+        <text x="3160" y="211" font-size="38" fill="#b2ef88">wwwwwwwwww</text>
+        <text x="3620" y="211" font-size="35" fill="#ffd09e">日本語でおk</text>
+        <text x="4090" y="211" font-size="39" fill="#eef0f4">(；ﾟДﾟ)</text>
+        <text x="4460" y="211" font-size="28" fill="#a4b4c9">逝ってよし</text>
+      </g>
+      <g class="lane" style="animation-duration:39s;animation-delay:-12s">
+        <text x="0" y="268" font-size="26" fill="#a4b4c9">ここはひどいインターネッツですね</text>
+        <text x="690" y="268" font-size="31" fill="#eef0f4">激しく同意</text>
+        <text x="1100" y="268" font-size="29" fill="#b2ef88">草不可避</text>
+        <text x="1490" y="268" font-size="27" fill="#a4b4c9">香具師</text>
+        <text x="1800" y="268" font-size="28" fill="#eef0f4">誰がうまいこと言えと</text>
+        <text x="2400" y="268" font-size="26" fill="#a4b4c9">ここはひどいインターネッツですね</text>
+        <text x="3090" y="268" font-size="31" fill="#eef0f4">激しく同意</text>
+        <text x="3500" y="268" font-size="29" fill="#b2ef88">草不可避</text>
+        <text x="3890" y="268" font-size="27" fill="#a4b4c9">香具師</text>
+        <text x="4200" y="268" font-size="28" fill="#eef0f4">誰がうまいこと言えと</text>
+      </g>
+      <g class="lane" style="animation-duration:36s;animation-delay:-25s">
+        <text x="0" y="321" font-size="27" fill="#eef0f4">乙です</text>
+        <text x="280" y="321" font-size="31" fill="#ffd09e">＼(^o^)／</text>
+        <text x="620" y="321" font-size="27" fill="#a4b4c9">な、なんだってー！</text>
+        <text x="1130" y="321" font-size="29" fill="#eef0f4">これは良スレ</text>
+        <text x="1580" y="321" font-size="27" fill="#a4b4c9">ｷﾎﾞﾝﾇ</text>
+        <text x="1880" y="321" font-size="30" fill="#b2ef88">ずっと人大杉</text>
+        <text x="2400" y="321" font-size="27" fill="#eef0f4">乙です</text>
+        <text x="2680" y="321" font-size="31" fill="#ffd09e">＼(^o^)／</text>
+        <text x="3020" y="321" font-size="27" fill="#a4b4c9">な、なんだってー！</text>
+        <text x="3530" y="321" font-size="29" fill="#eef0f4">これは良スレ</text>
+        <text x="3980" y="321" font-size="27" fill="#a4b4c9">ｷﾎﾞﾝﾇ</text>
+        <text x="4280" y="321" font-size="30" fill="#b2ef88">ずっと人大杉</text>
+      </g>
+    </g>
+    <rect y="48" width="960" height="310" fill="url(#edge)"/>
+    <g class="tea">
+      <text x="480" y="171" text-anchor="middle" fill="#b2ef88" font-size="46">( ´･ω･)っ旦</text>
+      <text x="480" y="224" text-anchor="middle" fill="#e4eaf0" font-size="28">まあ、お茶でも。</text>
+      <text x="480" y="272" text-anchor="middle" fill="#8996a6" font-size="13">何事もなかったかのように再開します。</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="959" height="359" rx="15" fill="none" stroke="#34404e"/>
+</svg>
