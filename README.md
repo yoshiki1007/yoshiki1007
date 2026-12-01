@@ -1,1 +1,1 @@
-![深夜のインターネット](./fujiko.svg)
+![](./fujiko.svg)
